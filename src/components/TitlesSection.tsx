@@ -14,6 +14,10 @@ export const TitlesSection: React.FC<Props> = ({ titulos }) => {
       const text = item.edicoes.length > 1 ? `Artilheiro (${item.edicoes.length}x)` : 'Artilheiro';
       return { className: 'title-card artilheiro', badgeClass: 'badge artilheiro', text };
     }
+    if (item.resultado === 'goldencrown') {
+      const text = item.edicoes.length > 1 ? `${item.edicoes.length}x` : 'Vencedor';
+      return { className: 'title-card goldencrown', badgeClass: 'badge goldencrown', text };
+    }
     const isCampeao = item.resultado === 'campeao';
     const text = isCampeao
       ? (item.edicoes.length > 1 ? `Campeão (${item.edicoes.length}x)` : 'Campeão')

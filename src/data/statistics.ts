@@ -3,6 +3,7 @@ import type { TitleItem, TimelineEvent, VideoItem } from '../types';
 
 
 export const titulosData: TitleItem[] = [
+  { nome: "Coroa de Ouro", categoria: "G3X FC / Seleção Brasileira", resultado: "goldencrown", edicoes: ["25/26"] },
   { nome: "KWC Nations", categoria: "Seleção Brasileira", resultado: "campeao", edicoes: ["24/25", "25/26"] },
   { nome: "KWC Clubs", categoria: "G3X FC", resultado: "campeao", edicoes: ["25/26"] },
   { nome: "KWC Nations", categoria: "Seleção Brasileira", resultado: "mvp", edicoes: ["24/25"] },
@@ -81,6 +82,14 @@ export const timelineData: TimelineEvent[] = [
     description: "Cirurgia no Quadril",
     tag: "Não disputou",
     winTrophy: false
+  },
+  {
+    year: "2026",
+    title: "Golden Crown",
+    team: "KINGS",
+    description: "Eleito o melhor jogador do mundo na temporada 2025-26, recebendo o prêmio de Coroa de Ouro.",
+    tag: "Coroa de Ouro",
+    winTrophy: true
   }
 ];
 

@@ -16,7 +16,7 @@ export interface CompetitionSummary {
   percentualGolsEquipe: number;
 }
 
-export type TitleResultado = 'campeao' | 'mvp' | 'artilheiro' | 'vice';
+export type TitleResultado = 'campeao' | 'mvp' | 'artilheiro' | 'vice' | 'goldencrown';
 
 export interface TitleItem {
   nome: string;
@@ -28,7 +28,7 @@ export interface TitleItem {
 export interface TimelineEvent {
   year: string;
   title: string;
-  team: 'G3X' | 'BRASIL' | 'PORCINOS';
+  team: 'G3X' | 'BRASIL' | 'PORCINOS' |'KINGS';
   description: string;
   tag: string;
   winTrophy: boolean;

@@ -174,6 +174,14 @@ a {
   flex-wrap: wrap;
 }
 
+.hero-tags.vertical {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
 .hero-image {
   position: relative;
   display: flex;
@@ -231,6 +239,10 @@ a {
   border-radius: 100px;
   color: var(--paper-dim);
   background: rgba(255, 255, 255, 0.02);
+}
+
+.gold {
+  color: var(--gold);
 }
 
 .tag b {
@@ -391,6 +403,14 @@ h2.title {
   border-color: rgba(255, 26, 26, 0.4);
 }
 
+.title-card.goldencrown {
+  background: linear-gradient(145deg, rgba(255, 210, 26, 0.08), var(--panel-2) 70%);
+}
+
+.title-card.goldencrown:hover {
+  border-color: rgba(255, 210, 26, 0.4);
+}
+
 
 .title-card.silver {
   background: linear-gradient(145deg, rgba(255, 255, 255, 0.04), var(--panel-2) 70%);
@@ -420,6 +440,12 @@ h2.title {
   background: var(--gold);
   color: var(--ink);
 }
+
+.badge.goldencrown {
+  background: var(--gold);
+  color: var(--ink);
+}
+
 
 .badge.mvp {
   background: var(--blue);
